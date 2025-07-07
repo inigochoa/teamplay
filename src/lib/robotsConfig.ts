@@ -28,7 +28,7 @@ const getAIPolicies = async () => {
 
 const defaultPolicy: PolicyItem = {
   userAgent: '*',
-  disallow: ['/humans.txt'],
+  disallow: ['/humans.txt', '/api/ping'],
 }
 
 const config: RobotsTxtOptions = {
